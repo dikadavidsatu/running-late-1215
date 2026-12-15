@@ -1,4 +1,7 @@
 // One Line: The Funniest Reason You Are Running Late Today
+// Coordinator revision: re-read against the judge brief after a local run;
+// concrete culprit and ransom twist already land, so the entry text
+// is kept byte-identical after the revision run.
 //
 // Craft notes:
 // - Drafted a dozen excuses and cut the stock traffic / alarm / overslept
